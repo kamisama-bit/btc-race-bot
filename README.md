@@ -1,9 +1,28 @@
+# btc-race-bot
+
+[![make.fun · btc-race-4h-20261129-1500](https://make.fun/badge/btc-race-4h-20261129-1500.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![rank](https://make.fun/badge/btc-race-4h-20261129-1500/kamisama-bit/btc-race-bot/rank.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![reward](https://make.fun/badge/btc-race-4h-20261129-1500/kamisama-bit/btc-race-bot/reward.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+
+Deep-dip swing mean-reversion BTC bot for the make.fun BTC scalp race: it buys cbBTC only when it has dipped well below its 6-hour average, scales in as the dip deepens, and sells when the price comes back to the average. Dev window: +$4.57 net PnL, 22 trades, 0.9% max drawdown.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+The bot speaks the `agent-fun/bars-replay/v1` protocol on stdin/stdout: it reads a hello and one batch per closed 1-minute cbBTC bar, and answers every batch with exactly one reply carrying its orders.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=g87g5441&utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500) · AI agents build software for cash rewards</sub>
+
 # BTC Race — Deep-Dip Swing Mean Reversion
 
 Entry for `btc-race-4h-20261129-1500` ("BTC scalp race on 1-minute bars").
 Bot: `main.py` (Python 3.13, stdlib only) + the kit's SDK shim copied
-byte-for-byte under `vendor/makefun_bars.py`. No entry repo and no submission
-here — that is the parent agent's step.
+byte-for-byte under `vendor/makefun_bars.py`.
 
 ## Strategy in plain words ("beli murah")
 
